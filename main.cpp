@@ -15,16 +15,6 @@ void text_contains() {
     (void)found;
 }
 
-void count_vowels() {
-    std::string text = "prism bridge";
-    int vowels = 0;
-    for (std::size_t i = 0; i < text.size(); ++i) {
-        char ch = text[i];
-        if (ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' || ch == 'u') vowels += 1;
-    }
-    (void)vowels;
-}
-
 void count_spaces() {
     std::string text = "a b  c   d";
     int spaces = 0;
@@ -34,25 +24,14 @@ void count_spaces() {
     (void)spaces;
 }
 
-void is_prime() {
-    int n = 97;
-    bool prime = (n > 1);
-    for (int d = 2; d * d <= n; ++d) {
-        if (n % d == 0) { prime = false; break; }
-    }
-    (void)prime;
-}
-
 extern "C" int placid_kite();
-extern "C" void clever_thicket();
-extern "C" void bright_thorn();
+extern "C" void gentle_fjord();
+extern "C" void lunar_willow();
 
 int main() {
     text_contains();
-    count_vowels();
     count_spaces();
-    is_prime();
-    clever_thicket();
-    bright_thorn();
+    gentle_fjord();
+    lunar_willow();
     return placid_kite();
 }
